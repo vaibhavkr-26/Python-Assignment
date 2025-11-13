@@ -1,0 +1,39 @@
+------------------- Daily Calorie Tracker -------------------
+Report Date & Time: 2025-11-14 03:02:37.701413
+
+Meal Name		Calories
+---------------------------------
+1.breakfast      	200.00
+2.dinner         	700.00
+---------------------------------
+Total:		900.00
+Average:	450.00
+Limit:		1000.00
+Status:		Within Limit 
+
+------------------- Daily Calorie Tracker -------------------
+Report Date & Time: 2025-11-14 03:04:13.820758
+
+Meal Name		Calories
+---------------------------------
+1.lunch          	300.00
+2.dinner         	700.00
+---------------------------------
+Total:		1000.00
+Average:	500.00
+Limit:		1000.00
+Status:		Within Limit 
+
+------------------- Daily Calorie Tracker -------------------
+Report Date & Time: 2025-11-14 03:05:25.866786
+
+Meal Name		Calories
+---------------------------------
+1.breakfast      	200.00
+2.lunch          	550.00
+3.dinner         	600.00
+---------------------------------
+Total:		1350.00
+Average:	450.00
+Limit:		1000.00
+Status:		Exceeded Limit 
